@@ -1,0 +1,8 @@
+# Table 10. MCU-FIT minimum reporting card.
+Item,Required fields,Common omission it fixes
+M. Memory,"Peak SRAM (scope stated), flash, external memory, NPU buffers, context length for LMs",Arena-only SRAM figures
+C. Compute,"End-to-end and model-only latency, clocks, NPU init time, CPU-fallback fraction",Hidden init and fallback costs
+U. Utility,Task accuracy; zero-shot accuracy on held-out sets; usable classes or prompts; retention R_zs with memory ratio,Closed-set results for open-set claims
+F. Full pipeline,Every component and where it runs; update cost and frequency of prototypes or class sets,The missing text tower or cloud oracle
+I. Inference energy,"Energy per inference marked as measured, simulated or projected, method, idle power, E_eff for the duty cycle or a statement that none applies",Projected energy presented as measured
+T. Toolchain,"Runtime and version, quantization method, calibration data, per-tensor precision, board, release status of code, models and scripts",Unreproducible numbers

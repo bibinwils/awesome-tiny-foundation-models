@@ -1,0 +1,7 @@
+"# Table 12. Zero-shot classification across memory scales (as reported in each model's own paper, not re-run; datasets and parameter scopes differ between rows)."
+Model,Parameters (as reported),Weight memory,Zero-shot top-1 (%),Runs on MCU,Ref.
+MobileCLIP-S2,"99.1M (35.7M image, 63.4M text)",about 198 MB at FP16 (computed),74.4 (ImageNet),No,[40]
+TinyCLIP ViT-39M/16,"58M (39M image, 19M text)","about 78 MB at FP16 (computed, image encoder)","63.5 (ImageNet, YFCC-15M training)",No,[42]
+TinyCLIP ViT-8M/16,"11M (8M image, 3M text)","about 16 MB at FP16 (computed, image encoder)","41.1 (ImageNet, YFCC-15M training)",No,[42]
+"AdaDINO, smallest subnet",6.2M,about 6 MB at 8 bits (reported),65.5 (ImageNet),On an Ethos-U55 test chip,[44]
+TinyVLM,"724K (trained, image encoder)",936 KB at INT8 (reported),"27.1 (COCO per image, 256-d, FP32 at 224 px); 16.0 (same, deployed INT8 encoder at 128 px); 6.3 (ImageNetV2, FP32)","Yes (ESP32-S3, measured)",[43]

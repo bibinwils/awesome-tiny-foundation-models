@@ -1,0 +1,17 @@
+"# Table 4. Payload models at or near MCU scale (as reported, not re-run)."
+Model,Modality,Params,Precision,Memory (as reported),Hardware,Headline result,Ref.
+"Deeploy TinyStories Llama (8 layers, d=64)",Language,not reported as a count; 512 kB of INT8 linear-layer weights,INT8,On-chip only (2 MiB L2 plus 4 MiB SRAM and 4 MiB MRAM neural memory); peak not reported,Siracusa RISC-V MCU plus N-Eureka NPU,"340 tok/s, 490 uJ/token",[22]
+"tinyLLAMA, BF16",Language,about 260K,BF16,688 KB (16-bit),GAP9,"1,219 tok/s at 57 mW",[30]
+TinyStories GPT-Neo via te-comp,Language,8.3M before vocabulary pruning,"4-bit weights (Q4_0), int4 KV cache","249 KB SRAM (96-token context), 3.62 MB flash","NXP S32K344 (Cortex-M7, 160 MHz)",about 1 tok/s,[39]
+"MCUBERT (BERT-tiny, BERT-mini)",Language,0.62M to 0.70M (from 4.30M); 3.64M to 3.93M (from 10.96M),INT8,under 256 KB for more than 512 tokens,"STM32F746, F767 and H7A3","BERT-tiny: 213 to 264 ms at 64 tokens, 2.9 to 3.6 s at 512 (H7A3, F767); 69.2% MNLI at 0.70M",[32]
+MobileBERT on ITA cluster,Language,about 25M [90],INT8,128 KiB L1 shared,22 nm RISC-V plus ITA (post-layout simulation),"1.60 mJ, 32.5 inf/s (128 tokens)",[31]
+TinyVLM,Vision-language,724K,INT8,"936 KB model; 464 KB arena in PSRAM (ESP32-S3); 1,085 KB flash with 256-d prototypes, 1,074 KB with 128-d (STM32H7, linker figures)",ESP32-S3 (measured),"396.7 ms, 49.8 mJ per image above idle (128 px); COCO per image, 256-d: 16.0% with the deployed INT8 encoder (128 px), 27.1% at FP32 and 224 px",[43]
+TinyCLIP ViT-8M/16,Vision-language,"8M image, 3M text",not reported,not reported,GPU (Nvidia V100),41.1% zero-shot ImageNet,[42]
+AdaDINO subnets,Vision-language,6.2M to 50.3M,not stated for the timings,about 6 MB of weights at 8 bits (smallest),Ethos-U55 test chip (7 nm),"25 to 182 ms, 1.2 to 8.4 mJ; 65.5 to 73.3% zero-shot ImageNet",[44]
+DINOv3 ViT teacher (on-device distillation),Vision,23.77M,"INT8, per-token scaling",1.20 MB peak L2; 22.11 MB weights streamed from flash,GAP9,teacher at 1.07 Hz; 98k-parameter student at 140.6 Hz,[142]
+MCUFormer,Vision,not reported as a count,INT8,"319 KB peak, 0.90 MB flash",STM32F746,73.62% ImageNet top-1,[28]
+TinyFormer,Vision,731K effective weights,"INT8, sparse","300 KB peak, 0.91 MB flash",STM32F746,96.1% CIFAR-10; 3.9 s,[29]
+TinyissimoYOLO,Vision,422k,INT8,under 0.5 MB weights,MAX78000,"180 fps, 196 uJ",[51]
+PicoSAM2 (distilled from SAM 2),Vision,1.3M,INT8 (not restated for the timings),1.22 MB model; peak not reported,"STM32N6, GAP9, IMX500","13.7, 42.1 and 14.3 ms; 50.5% COCO mIoU","[146, 147]"
+STYOLOMicro (projection variant),Vision,1.69M,not reported,"2.46 MB RAM, 2.00 MB flash",STM32N6,30.12 COCO mAP (640 px); 42.99 ms at 320 px,[52]
+Transformer for radar (TinyRadarNN data),Sensing,263K,INT8,"263 KB model, fits the 512 KB L2; peak not reported",GAP8 (100 MHz),"77.15% accuracy; 9.24 ms, 0.47 mJ",[24]

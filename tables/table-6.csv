@@ -1,0 +1,11 @@
+"# Table 6. Foundation models as tools: reported outcomes (as reported, not re-run)."
+Work,Foundation model used,TinyML stage,Target,Reported outcome,Ref.
+LLM-Synth4KWS,LLM plus TTS engines,Data (hard negatives),Custom KWS,"+3.7% AUC, +11.3% confusable AUC on Speech Commands",[73]
+SynTTS-Commands,CosyVoice 2 TTS,Data (full dataset),Low-power KWS,"Up to 99.5% (English), 98% (Chinese) accuracy",[74]
+Clip4Retrofit,CLIP teacher,Labelling and payload,Vehicle camera,"About 35 ms per frame, 24.6 MB model; camera fitted in thousands of vehicles",[46]
+LLM-designed TinyML (LMaNet),LLM,Architecture search,"STM32H743, 320 KB SRAM","74.5% CIFAR-100, 165 KB SRAM, 0.54 MB flash",[70]
+AutoMCU,Multi-agent LLM,Search plus feasibility,"STM32F407, STM32H723",87.62% CIFAR-10 in 1.56 GPU h (muNAS: 87.88% in 173.87 GPU h),[71]
+LLM-NAS,GPT-4.1,Hardware-aware search,"HW-NAS-Bench devices (edge GPU, RPi, Edge TPU, Pixel 3, FPGA, ASIC)","Up to 54% lower latency (on the FPGA, at 1.8 points lower CIFAR-10 accuracy)",[72]
+LLM TinyML lifecycle,GPT-4o,Data to deployment,Arduino Nano 33 BLE,Automates key stages (36.7% success in sketch generation); full automation not reached,[69]
+LLMs for embedded code,"GPT-4, GPT-3.5, PaLM 2",Firmware and drivers,nRF52 and others,66% functional I2C drivers (GPT-4),[114]
+AdaDINO,Cloud multimodal LLM,Runtime class refinement,Ethos-U55 test chip,37% compute saving from selection alone,[44]

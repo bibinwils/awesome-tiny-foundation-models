@@ -1,0 +1,12 @@
+"# Table 9. Representative deployments by application (as reported, not re-run)."
+Application,Work,Model,Hardware,Latency,Energy or power,Ref.
+EMG gestures and kinematics,TinyMyo,3.6M-parameter transformer foundation model,GAP9,0.785 s,about 44.9 mJ; 57 mW envelope,[127]
+EEG analysis,FEMBA-Tiny,"Bidirectional Mamba foundation model, 7.8M parameters, INT8 build",GAP9 at 370 MHz,1.70 s per 5 s window,75 mJ; 44.1 mW,[128]
+Radar gestures,Tiny transformer block,Transformer,GAP9,0.14 ms,4.92 uJ,[23]
+Zero-shot recognition,TinyVLM,724K-parameter distilled CLIP-style encoder,ESP32-S3 (arena in PSRAM),396.7 ms,49.8 mJ above idle,[43]
+Drone gate-pose estimation (on-device adaptation),"DINOv3 teacher, CNN student","23.77M teacher, 98k student",GAP9,teacher 1.07 Hz; student 140.6 Hz,148.27 J per 29.8 min adaptation,[142]
+Object detection,STYOLOMicro (projection variant),YOLO-style detector,STM32N6,42.99 ms,not reported,[52]
+Object detection,TinyissimoYOLO,422k-param detector,MAX78000,up to 180 fps,196 uJ,[51]
+Pest monitoring,MobileNetV3-SSDLite,3.44M-param detector,GAP9 with NE16,147 ms,4.85 mJ,[125]
+CubeSat Earth observation,Quantized CNNs,"SqueezeNet, MobileNetV3, EfficientNet, MCUNet",STM32N6,3.22 to 30.38 ms,0.68 to 6.45 mJ,[126]
+Text generation,TinyStories Llama,8-layer language model,Siracusa,about 2.9 ms per token (340 tok/s),490 uJ per token,[22]

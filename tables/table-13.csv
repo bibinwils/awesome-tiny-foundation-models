@@ -1,0 +1,11 @@
+"# Table 13. Transformer and sequence foundation-model payloads on MCU-class hardware (as reported, not re-run; rows marked as simulated were not measured on a chip)."
+Model,Params or size,Precision,Hardware,Throughput or latency,Energy,Memory,Ref.
+"TinyStories Llama (8 layers, d=64)",not reported as a count; 512 kB of INT8 linear-layer weights,INT8,"Siracusa (16 nm RISC-V plus NPU, 360 MHz)",340 tok/s,490 uJ/token,On-chip only; peak not reported,[22]
+tinyLLAMA,about 260K,BF16,GAP9 (370 MHz),"1,219 tok/s",47.5 uJ/token; 57 mW average,688 KB (16-bit),[30]
+TinyStories GPT-Neo,8.3M before vocabulary pruning,"4-bit weights (Q4_0), int4 KV cache","NXP S32K344 (Cortex-M7, 160 MHz)",about 1 tok/s,not reported,"249 KB SRAM (96-token context), 3.62 MB flash",[39]
+MobileBERT,about 25M [90],INT8,"ITA RISC-V cluster (22 nm, simulated)",32.5 inf/s (128 tokens),1.60 mJ/inf,128 KiB L1,[31]
+Whisper-Tiny encoder,not reported,INT8,"ITA RISC-V cluster (22 nm, simulated)",6.52 inf/s (512 tokens),5.55 mJ/inf,128 KiB L1,[31]
+DINOv2-Small,not reported,INT8,"ITA RISC-V cluster (22 nm, simulated)",4.83 inf/s (241 tokens),7.31 mJ/inf,128 KiB L1,[31]
+BERT-tiny and BERT-mini (MCUBERT),0.62M to 0.70M and 3.64M to 3.93M,INT8,STM32F767 and H7A3 (Cortex-M7),"BERT-tiny: 213 to 264 ms at 64 tokens, 2.9 to 3.6 s at 512",not reported,under 256 KB for more than 512 tokens,[32]
+TinyMyo (EMG),3.6M,INT8 (LayerNorm scales and final logits in FP32),GAP9 at 370 MHz,0.785 s per window,about 44.9 mJ,weights streamed from external RAM; peak not reported,[127]
+"FEMBA-Tiny (EEG, Mamba)",7.8M,INT8; a second build has 2-bit weights,GAP9 at 370 MHz,1.70 s per 5 s window (2-bit: 1.69 s),75 mJ (2-bit: not reported),"7.8 MB of weights (2-bit: about 2 MB), streamed from external RAM; peak not reported",[128]

@@ -1,0 +1,17 @@
+# Table 1. Positioning against related surveys.
+Survey,Year,Device scale,Foundation models covered,Payload vs tool split,Micro-NPU comparison,Reporting protocol
+Somvanshi et al. [1],2025 (CSUR 2026),MCU to accelerators,Outlook only,No,Partial,No
+Lin et al. [2],2023,MCU,No,No,No,No
+Giorgetti and Pau [3],2025,"Edge GPU, phone, some MCU",Yes (generative),No,No,No
+Abushahla et al. [4],2025,MCU,Compression only,No,Partial,No
+"Xu et al.; Zheng et al. [5, 6]",2024; 2025,Phone and other edge devices,LLMs,No,No,No
+Sharshar et al. [7],2025,"Phone, IoT devices",VLMs,No,No,No
+Pazmiño-Ortiz et al. [130],2026,MCU and extreme edge,Tiny transformers; LLMs only as adjacent work,No,No,Minimum reporting fields
+Vu et al. [131],2026,MCU devices with cloud models,Large models kept off the device,No,No,No
+Lamaakal et al. [132],2025,"Phone, IoT, embedded",Tiny language models,No,No,No
+Kamath et al. [134],2026,Sensor nodes to edge servers (6G),Tiny language models for semantic communication,No,No,No (heuristic efficiency score)
+Edge vision deployment study [135],2026,Edge GPU and NPU down to MCU,No (CNN vision models; ViTs discussed only as a deployment challenge),No,No,No (hardware-to-model mapping tables)
+Sur et al. [138],2026,Phone and edge device,Small language models,No,No,No
+Ghazal et al. [139],2026,"MCU, custom and commercial accelerators",None stated,No,Partial,No
+Eschiabel and Nazar [140],2026,TinyML devices,No,No,No,No (benchmark gap analysis of 191 studies)
+This survey,2026,MCU and micro-NPU (up to about 8 MB),"Vision, language, multimodal, audio, biosignal",Yes,Yes,Yes (MCU-FIT)

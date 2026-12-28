@@ -1,0 +1,11 @@
+# Table 5. Compression families and what they save at MCU scale.
+Family,Representative methods,Saves peak SRAM,Saves flash,Saves latency or energy,Preserves zero-shot interface,Main risk at MCU scale
+INT8 PTQ or QAT,"Jacob et al., LSQ [56, 57]",Yes (4x vs FP32),Yes,"Yes, on all NPUs","Yes, if embeddings quantized consistently",Outlier channels in transformers
+Low-bit and mixed precision,"HAQ, memory-driven MP, GPTQ, AWQ [58, 101, 59, 60]",Partly,Yes,Only with kernel or hardware support,Usually,Unsupported on most micro-NPUs
+Binary or ternary,"XNOR-Net, BitNet b1.58 [107, 62]",Yes,Yes (up to 32x),Hardware-dependent,Rarely tested,Large accuracy loss for small models
+Unstructured pruning,"Deep Compression, SpArSe [89, 103]",Rarely,Yes,Rarely,Yes,"Index overhead, irregular access"
+Structured or layer pruning,BF16 tiny transformers [30],Yes,Yes,Yes,Partly,Steep accuracy cliffs
+Distillation,"TinyCLIP, EdgeSAM [42, 50]",Via smaller student,Via smaller student,Via smaller student,"Yes, if embedding space is distilled",Capacity gap; teacher choice
+Memory-aware NAS,"MCUNet, MicroNets, muNAS, MCUFormer [13, 25, 65, 28]",Yes,Yes,Yes,Not by itself,Search cost; proxy mismatch
+Elastic embeddings,"Matryoshka, Once-for-All [54, 63]",Selectable,One artefact for many budgets,Selectable,Yes,Small prefixes lose fine-grained classes
+Scheduling and tiling,"Reordering, patch-based, DORY [102, 14, 21]",Yes (4 to 8x),No,Small overhead,Unaffected,Recomputation; compiler support

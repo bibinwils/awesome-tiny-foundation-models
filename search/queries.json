@@ -1,0 +1,41 @@
+{
+ "since": "2020-01-01",
+ "until": "2026-12-18",
+ "queries": [
+  {
+   "id": "Q1",
+   "arxiv": "(abs:microcontroller OR abs:microcontrollers OR abs:MCU OR abs:MCUs OR abs:TinyML) AND (abs:\"foundation model\" OR abs:\"foundation models\")",
+   "openalex": "microcontroller TinyML foundation model"
+  },
+  {
+   "id": "Q2",
+   "arxiv": "(abs:microcontroller OR abs:microcontrollers OR abs:MCU OR abs:MCUs OR abs:TinyML) AND (abs:\"language model\" OR abs:\"language models\" OR abs:LLM OR abs:LLMs)",
+   "openalex": "microcontroller small language model deployment"
+  },
+  {
+   "id": "Q3",
+   "arxiv": "(abs:microcontroller OR abs:microcontrollers OR abs:MCU OR abs:MCUs OR abs:TinyML) AND (abs:\"vision-language\" OR abs:CLIP OR abs:\"segment anything\")",
+   "openalex": "microcontroller vision-language CLIP distillation"
+  },
+  {
+   "id": "Q4",
+   "arxiv": "(abs:microcontroller OR abs:microcontrollers OR abs:MCU OR abs:MCUs) AND (abs:transformer OR abs:transformers OR abs:attention)",
+   "openalex": "transformer deployment microcontroller"
+  },
+  {
+   "id": "Q5",
+   "arxiv": "(abs:NPU OR abs:\"Cortex-M\" OR abs:\"Ethos-U\" OR abs:STM32N6 OR abs:GAP9 OR abs:MAX78000) AND (abs:microcontroller OR abs:microcontrollers OR abs:TinyML)",
+   "openalex": "micro-NPU microcontroller neural network benchmark"
+  },
+  {
+   "id": "Q6",
+   "arxiv": "abs:TinyML AND (abs:LLM OR abs:LLMs OR abs:\"large language model\" OR abs:\"large language models\") AND (abs:\"architecture search\" OR abs:synthetic OR abs:\"code generation\" OR abs:labelling OR abs:labeling)",
+   "openalex": "TinyML large language model architecture search synthetic data code generation"
+  },
+  {
+   "id": "Q7",
+   "arxiv": "(abs:microcontroller OR abs:microcontrollers OR abs:MCU OR abs:MCUs) AND abs:distillation AND (abs:teacher OR abs:DINO OR abs:CLIP OR abs:\"foundation model\")",
+   "openalex": "knowledge distillation foundation model teacher microcontroller"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# Table 2. Device classes targeted by foundation-model-derived TinyML (approximate ranges set by us as a guide; vendor figures in Section 8).
+Class,Example parts,On-chip SRAM,Flash,Peak compute,Typical active power,What fits
+Low-end MCU,Cortex-M0+/M4,32 to 320 KB,256 KB to 1 MB,tens of MOPS,1 to 50 mW,"KWS, anomaly detection, sub-100K-parameter encoders"
+High-end MCU,"Cortex-M7 (STM32F7, STM32H7), Cortex-M33",320 KB to 3 MB,1 to 4 MB,0.2 to 1 GOPS,50 to 300 mW,"ImageNet-class CNNs, tiny ViTs, BERT-tiny, CLIP-distilled image towers"
+MCU with vector extension,Cortex-M55/M85 with Helium,0.5 to 4 MB,2 to 8 MB,1 to 5 GOPS,50 to 300 mW,"INT8 transformers, tiny LMs with short contexts"
+MCU plus micro-NPU,"Ethos-U55/U65/U85, Neural-ART, Neutron, MAX78000",128 KB to 13.5 MB plus NPU buffers,0.5 to 5.5 MB or external,5 GOPS to 4 TOPS,10 to 500 mW,"INT8 detectors, CLIP-style encoders, small LMs"
+RISC-V cluster MCU,"GAP8, GAP9, Siracusa-class research SoCs",0.5 to 2 MB L2 plus L1,2 MB or external,10 to 150 GOPS,10 to 170 mW,"Tiny transformers, small LMs at hundreds to about 1,200 tokens per second"

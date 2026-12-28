@@ -1,0 +1,10 @@
+"# Table 11. ImageNet classification on MCUs (as reported, not re-run)."
+Model,Year,Top-1 (%),Peak SRAM or RAM,Flash or params,Precision,Hardware,Latency,Ref.
+"Integer-only MobileNetV1 0.75, 224 px",2020,68.0,under 512 KB,under 2 MB flash,"Mixed 8, 4 and 2 bits",STM32H7 (400 MHz),about 2 s (0.5 fps),[101]
+MCUNet,2020,70.7,0.49 MB,1.9 MB flash,INT4,STM32H743,not reported,[13]
+MCUNetV2-H7,2021,71.8,465 KB,"2,032 KB flash",INT8,STM32H743,not reported,[14]
+MCUFormer (ViT),2023,73.6,319 KB,0.90 MB flash,INT8,STM32F746,not reported,[28]
+MCUFormer (ViT),2023,74.0,505 KB,1.95 MB flash,INT8,STM32H743,not reported,[28]
+STResNetMicro,2026,66.7 (FP32),0.882 MB,1.5M params,INT8 for RAM and latency,STM32N6,14.36 ms,[52]
+STResNetMilli,2026,70.0 (FP32),1.39 MB,3.0M params,INT8 for RAM and latency,STM32N6,18.29 ms,[52]
+STResNetTiny,2026,71.6 (FP32),1.39 MB,3.99M params,INT8 for RAM and latency,STM32N6,21.29 ms,[52]

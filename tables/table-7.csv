@@ -1,0 +1,12 @@
+# Table 7. MCU and micro-NPU inference stacks.
+Stack,Type,Targets,Transformer support,Memory planning,Reported advantage,Ref.
+TensorFlow Lite Micro (LiteRT Micro),Interpreter,"Cortex-M, RISC-V, DSPs",Partial (operator set grows by version),Static arena,"Portability, vendor kernels",[18]
+CMSIS-NN,Kernel library,Cortex-M,INT8 and INT16 matmul kernels,Via host runtime,"4.6x throughput, 4.9x energy vs baseline",[19]
+TinyEngine,Code generator,Cortex-M,CNN-focused,"In-place, patch-based","1.7 to 3.3x faster, 3.4x less memory","[13, 14]"
+PULP-NN,Kernel library,RISC-V clusters,Via DORY [23],Via host,15.5 MACs/cycle INT8,[20]
+DORY,Code generator,GAP8 and other PULP-based chips,CNN-focused,L1/L2/L3 tiling,63 pJ/MAC on GAP8,[21]
+Deeploy,Compiler,Heterogeneous RISC-V MCUs with NPUs,"Yes (small LMs, attention)","Tiling, NPU offload","340 tok/s, 490 uJ/token",[22]
+te-comp,MLIR compiler,Cortex-M,Yes (GPT-Neo),Whole-model static,38% less SRAM than TinyEngine (average),[39]
+Vela (Ethos-U),Vendor compiler,"Ethos-U55, U65, U85",U85: yes; U55/U65: limited,NPU SRAM scheduling,CPU fallback partitioning,[122]
+ST Edge AI / STM32Cube.AI,Vendor compiler,"STM32, Neural-ART",Partial (unmapped operators run on the Cortex-M55),Vendor planner,Published STM32N6 tables,[123]
+ExecuTorch,Runtime and exporter,"Cortex-M, Ethos-U",Via Ethos-U back end,Ahead-of-time,PyTorch-native path,[124]
