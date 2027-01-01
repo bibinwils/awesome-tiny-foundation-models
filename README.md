@@ -1,6 +1,6 @@
 # Foundation Models on Microcontrollers and Micro-NPUs: A Survey, Taxonomy and the MCU-FIT Reporting Protocol
 
-Companion repository for the survey *Foundation Models on Microcontrollers and Micro-NPUs: A Survey, Taxonomy and the MCU-FIT Reporting Protocol* by Dr Bibin Wilson (2026). It holds the paper list, every table of the survey in machine-readable form, the figures and the search queries.
+Companion repository for the survey *Foundation Models on Microcontrollers and Micro-NPUs: A Survey, Taxonomy and the MCU-FIT Reporting Protocol* by Dr Bibin Wilson (2026). It holds the paper list, every table of the survey in machine-readable form, the figures and example search queries.
 
 ## Contents
 
@@ -9,7 +9,7 @@ Companion repository for the survey *Foundation Models on Microcontrollers and M
 - `references.bib`: the same references as BibTeX (`@misc` entries; check fields before reuse).
 - `tables/`: every table in the paper as CSV, with its caption in the first row. Numbers in the tables are as reported by the original authors, not re-run.
 - `figures/`: the figures of the paper (PDF).
-- `search/`: the keyword queries behind the literature collection and `search_counts.py`, which counts matching records on arXiv and OpenAlex.
+- `search/`: keyword queries written after the literature was gathered, for readers who want to run a comparable search, and `search_counts.py`, which counts matching records on arXiv and OpenAlex.
 
 ## MCU-FIT reporting card
 
